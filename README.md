@@ -36,7 +36,7 @@ You need macOS 14 or later and the Swift toolchain (Xcode or the Command Line
 Tools).
 
 ```sh
-git clone https://github.com/jscollins-dev/mac-os-message-extract.git
+git clone https://github.com/jscollinsco/mac-os-message-extract.git
 cd mac-os-message-extract
 ./build_app.sh
 mv MessageExtract.app /Applications/
